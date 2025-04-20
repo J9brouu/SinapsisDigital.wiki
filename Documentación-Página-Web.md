@@ -1,5 +1,10 @@
 # Informe del Proyecto: Sinapsis Digital
 
+## Mockup de Página Web
+
+![Mockup Pagina](https://github.com/user-attachments/assets/21265bbb-bf21-419a-ac7b-a05a215b6a60)
+
+
 ## Descripción General
 El proyecto **Sinapsis Digital** es un sitio web diseñado para ofrecer servicios tecnológicos y soluciones digitales. Incluye varias páginas HTML, estilos CSS personalizados, scripts JavaScript y funcionalidades PHP para manejar formularios y conexiones a bases de datos.
 
